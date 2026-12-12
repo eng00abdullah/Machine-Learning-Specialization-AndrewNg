@@ -1,21 +1,88 @@
-# Machine Learning Specialization — Notes (Andrew Ng)
+<div align="center">
 
-Bilingual (English / Arabic) study notes for the **Machine Learning Specialization** by Andrew Ng (DeepLearning.AI, on Coursera): one note per video lecture, a cheat sheet and practice questions for every week, verified Python code, and charts drawn to match the lecture visuals.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f62fe,50:8a3ffc,100:d02670&height=220&section=header&text=Machine%20Learning%20Specialization&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Andrew%20Ng%20%C2%B7%20DeepLearning.AI%20%C2%B7%20Stanford&descAlignY=58&descSize=18" width="100%"/>
 
-ملخصات مذاكرة بالإنجليزي والعربي لتخصص **Machine Learning Specialization** بتاع Andrew Ng: نوت لكل فيديو، وcheat sheet وأسئلة تدريبية لكل أسبوع، وكود بايثون متتحقق منه، ورسوم مرسومة زي اللي في المحاضرات.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A3FFC&center=true&vCenter=true&width=720&lines=151+lectures.+Zero+screenshots.;Every+note+in+English+and+Arabic.;Code+that+reproduces+the+board+numbers.;Charts+drawn+for+every+idea+that+deserves+one." alt="Typing SVG" /></a>
 
-## How to use / إزاي تستخدمها
+![Courses](https://img.shields.io/badge/courses-3%2F3-0f62fe?style=for-the-badge&logo=coursera&logoColor=white)
+![Lectures](https://img.shields.io/badge/lectures-151-8a3ffc?style=for-the-badge)
+![Charts](https://img.shields.io/badge/charts-104-d02670?style=for-the-badge)
+![Languages](https://img.shields.io/badge/notes-EN%20%2B%20AR-009d9a?style=for-the-badge)
+![License](https://img.shields.io/badge/license-CC%20BY%204.0-24a148?style=for-the-badge)
 
-- Each week has `English/` and `العربي/` folders with the same notes, plus `Charts/` and a runnable `weekXX_code.py`.
-- كل أسبوع فيه فولدر `English/` وفولدر `العربي/` بنفس النوتس، وفولدر `Charts/` للرسوم، وملف كود `weekXX_code.py` بيشتغل على طول.
-- The notes also work as an Obsidian vault folder: clone the repo into your vault and the links and charts render as-is.
-- النوتس بتشتغل كمان جوه Obsidian: اعمل clone للريبو جوه الـ vault واللينكات والرسوم هتظهر زي ما هي.
+**If these notes save you an evening of confusion, drop a star — it genuinely helps other learners find them.**
 
-## Contents / المحتوى
+</div>
 
-### Course 1 - Supervised Machine Learning Regression and Classification
+---
 
-**Week 01 - Introduction to Machine Learning** — 20 videos
+## Why this repo exists
+
+Andrew Ng's Machine Learning Specialization is where most people start — and where most people end up with notes that are either a wall of screenshots or a copy of the slides. This repo is the opposite:
+
+| | Typical notes repo | This repo |
+|---|---|---|
+| Coverage | Random weeks, abandoned halfway | **All 151 lectures, all 10 weeks, finished** |
+| Language | English only | **English + Arabic, identical content** |
+| Code | Copied lab solutions | **Written from scratch, output verified against the lectures** |
+| Visuals | Screenshots | **104 charts drawn and embedded where they're explained** |
+| Self-testing | None | **Cheat sheet + 14 practice questions every week** |
+
+## The journey
+
+```mermaid
+flowchart LR
+    A["Course 1<br/>Supervised ML<br/>Regression + Classification"] --> B["Course 2<br/>Advanced Learning<br/>Neural nets · Trees · Advice"]
+    B --> C["Course 3<br/>Unsupervised · Recommenders<br/>Reinforcement Learning"]
+    style A fill:#0f62fe,color:#fff,stroke:none
+    style B fill:#8a3ffc,color:#fff,stroke:none
+    style C fill:#d02670,color:#fff,stroke:none
+```
+
+| # | Course | Weeks | Lectures | Status |
+|---|--------|-------|----------|--------|
+| 1 | Supervised Machine Learning Regression and Classification | 3 | 42 | Complete |
+| 2 | Advanced Learning Algorithms | 4 | 63 | Complete |
+| 3 | Unsupervised Learning Recommenders Reinforcement Learning | 3 | 46 | Notes complete |
+
+## Proof, not promises
+
+The code in this repo doesn't just run — it **reproduces the exact numbers from the lectures**:
+
+| Lecture moment | What the code prints |
+|---|---|
+| Cost function intuition, J(w) for w = 1, 0.5, 0, -0.5 | `0.00, 0.58, 2.33, 5.25` — identical to the board |
+| Coffee-roasting neural network | `z = [165, -531, 900]`, `a = [1, 0, 1]` — identical |
+| Cat dataset decision tree splits | Information gains `0.28 / 0.03 / 0.12` — identical |
+| Mars rover, gamma = 0.5 | `Q(4, left) = 12.50` — identical |
+| Q-learning on the rover | Recovers the exact Q-table, max error `0.000` |
+
+## How each week is organized
+
+```
+Week 01 - Introduction to Machine Learning/
+├── English/     one note per lecture + cheat sheet + practice questions
+├── العربي/       the same notes in Arabic, English terms kept visible
+├── Charts/      figures embedded inline, right where they're explained
+├── week01_code.py    verified code reproducing the lectures' results
+└── make_charts.py    regenerates every chart in the week
+```
+
+1. **Read** the lecture note — English or Arabic, same content.
+2. **Test** yourself with the practice questions before unfolding the answers.
+3. **Run** the week's code and watch the lecture's numbers come out of your own machine.
+4. **Revise** from the cheat sheet the night before an exam or an interview.
+
+Clone it into an Obsidian vault and every link and chart renders as-is.
+
+---
+
+## Full index
+
+<details>
+<summary><b>Course 1 - Supervised Machine Learning Regression and Classification</b> — 42 lectures</summary>
+
+### Week 01 - Introduction to Machine Learning — 20 lectures
 
 - [01 - Welcome to machine learning](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2001%20-%20Introduction%20to%20Machine%20Learning/English/01%20-%20Welcome%20to%20machine%20learning.md)
 - [02 - Applications of machine learning](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2001%20-%20Introduction%20to%20Machine%20Learning/English/02%20-%20Applications%20of%20machine%20learning.md)
@@ -37,10 +104,10 @@ Bilingual (English / Arabic) study notes for the **Machine Learning Specializati
 - [18 - Learning rate](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2001%20-%20Introduction%20to%20Machine%20Learning/English/18%20-%20Learning%20rate.md)
 - [19 - Gradient descent for linear regression](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2001%20-%20Introduction%20to%20Machine%20Learning/English/19%20-%20Gradient%20descent%20for%20linear%20regression.md)
 - [20 - Running gradient descent](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2001%20-%20Introduction%20to%20Machine%20Learning/English/20%20-%20Running%20gradient%20descent.md)
-- [Cheat Sheet - Week 01](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2001%20-%20Introduction%20to%20Machine%20Learning/English/Cheat%20Sheet%20-%20Week%2001.md)
-- [Practice Questions - Week 01](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2001%20-%20Introduction%20to%20Machine%20Learning/English/Practice%20Questions%20-%20Week%2001.md)
+- **[Cheat Sheet - Week 01](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2001%20-%20Introduction%20to%20Machine%20Learning/English/Cheat%20Sheet%20-%20Week%2001.md)**
+- **[Practice Questions - Week 01](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2001%20-%20Introduction%20to%20Machine%20Learning/English/Practice%20Questions%20-%20Week%2001.md)**
 
-**Week 02 - Regression with Multiple Input Variables** — 14 videos
+### Week 02 - Regression with Multiple Input Variables — 14 lectures
 
 - [01 - Multiple features](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2002%20-%20Regression%20with%20Multiple%20Input%20Variables/English/01%20-%20Multiple%20features.md)
 - [02 - Vectorization part 1](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2002%20-%20Regression%20with%20Multiple%20Input%20Variables/English/02%20-%20Vectorization%20part%201.md)
@@ -56,10 +123,10 @@ Bilingual (English / Arabic) study notes for the **Machine Learning Specializati
 - [12 - Addressing overfitting](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2002%20-%20Regression%20with%20Multiple%20Input%20Variables/English/12%20-%20Addressing%20overfitting.md)
 - [13 - Cost function with regularization](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2002%20-%20Regression%20with%20Multiple%20Input%20Variables/English/13%20-%20Cost%20function%20with%20regularization.md)
 - [14 - Regularized linear regression](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2002%20-%20Regression%20with%20Multiple%20Input%20Variables/English/14%20-%20Regularized%20linear%20regression.md)
-- [Cheat Sheet - Week 02](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2002%20-%20Regression%20with%20Multiple%20Input%20Variables/English/Cheat%20Sheet%20-%20Week%2002.md)
-- [Practice Questions - Week 02](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2002%20-%20Regression%20with%20Multiple%20Input%20Variables/English/Practice%20Questions%20-%20Week%2002.md)
+- **[Cheat Sheet - Week 02](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2002%20-%20Regression%20with%20Multiple%20Input%20Variables/English/Cheat%20Sheet%20-%20Week%2002.md)**
+- **[Practice Questions - Week 02](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2002%20-%20Regression%20with%20Multiple%20Input%20Variables/English/Practice%20Questions%20-%20Week%2002.md)**
 
-**Week 03 - Classification** — 8 videos
+### Week 03 - Classification — 8 lectures
 
 - [01 - Motivations](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2003%20-%20Classification/English/01%20-%20Motivations.md)
 - [02 - Logistic regression](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2003%20-%20Classification/English/02%20-%20Logistic%20regression.md)
@@ -69,12 +136,15 @@ Bilingual (English / Arabic) study notes for the **Machine Learning Specializati
 - [06 - Gradient Descent Implementation](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2003%20-%20Classification/English/06%20-%20Gradient%20Descent%20Implementation.md)
 - [07 - Regularized logistic regression](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2003%20-%20Classification/English/07%20-%20Regularized%20logistic%20regression.md)
 - [08 - Andrew Ng and Fei-Fei Li on Human-Centered AI](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2003%20-%20Classification/English/08%20-%20Andrew%20Ng%20and%20Fei-Fei%20Li%20on%20Human-Centered%20AI.md)
-- [Cheat Sheet - Week 03](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2003%20-%20Classification/English/Cheat%20Sheet%20-%20Week%2003.md)
-- [Practice Questions - Week 03](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2003%20-%20Classification/English/Practice%20Questions%20-%20Week%2003.md)
+- **[Cheat Sheet - Week 03](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2003%20-%20Classification/English/Cheat%20Sheet%20-%20Week%2003.md)**
+- **[Practice Questions - Week 03](Course%201%20-%20Supervised%20Machine%20Learning%20Regression%20and%20Classification/Week%2003%20-%20Classification/English/Practice%20Questions%20-%20Week%2003.md)**
 
-### Course 2 - Advanced Learning Algorithms
+</details>
 
-**Week 01 - Neural Networks** — 17 videos
+<details>
+<summary><b>Course 2 - Advanced Learning Algorithms</b> — 63 lectures</summary>
+
+### Week 01 - Neural Networks — 17 lectures
 
 - [01 - Welcome](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2001%20-%20Neural%20Networks/English/01%20-%20Welcome.md)
 - [02 - Neurons and the brain](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2001%20-%20Neural%20Networks/English/02%20-%20Neurons%20and%20the%20brain.md)
@@ -93,10 +163,10 @@ Bilingual (English / Arabic) study notes for the **Machine Learning Specializati
 - [15 - Matrix multiplication](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2001%20-%20Neural%20Networks/English/15%20-%20Matrix%20multiplication.md)
 - [16 - Matrix multiplication rules](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2001%20-%20Neural%20Networks/English/16%20-%20Matrix%20multiplication%20rules.md)
 - [17 - Matrix multiplication code](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2001%20-%20Neural%20Networks/English/17%20-%20Matrix%20multiplication%20code.md)
-- [Cheat Sheet - Week 01](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2001%20-%20Neural%20Networks/English/Cheat%20Sheet%20-%20Week%2001.md)
-- [Practice Questions - Week 01](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2001%20-%20Neural%20Networks/English/Practice%20Questions%20-%20Week%2001.md)
+- **[Cheat Sheet - Week 01](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2001%20-%20Neural%20Networks/English/Cheat%20Sheet%20-%20Week%2001.md)**
+- **[Practice Questions - Week 01](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2001%20-%20Neural%20Networks/English/Practice%20Questions%20-%20Week%2001.md)**
 
-**Week 02 - Neural Network Training** — 15 videos
+### Week 02 - Neural Network Training — 15 lectures
 
 - [01 - TensorFlow implementation](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2002%20-%20Neural%20Network%20Training/English/01%20-%20TensorFlow%20implementation.md)
 - [02 - Training Details](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2002%20-%20Neural%20Network%20Training/English/02%20-%20Training%20Details.md)
@@ -113,10 +183,10 @@ Bilingual (English / Arabic) study notes for the **Machine Learning Specializati
 - [13 - What is a derivative](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2002%20-%20Neural%20Network%20Training/English/13%20-%20What%20is%20a%20derivative.md)
 - [14 - Computation graph](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2002%20-%20Neural%20Network%20Training/English/14%20-%20Computation%20graph.md)
 - [15 - Larger neural network example](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2002%20-%20Neural%20Network%20Training/English/15%20-%20Larger%20neural%20network%20example.md)
-- [Cheat Sheet - Week 02](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2002%20-%20Neural%20Network%20Training/English/Cheat%20Sheet%20-%20Week%2002.md)
-- [Practice Questions - Week 02](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2002%20-%20Neural%20Network%20Training/English/Practice%20Questions%20-%20Week%2002.md)
+- **[Cheat Sheet - Week 02](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2002%20-%20Neural%20Network%20Training/English/Cheat%20Sheet%20-%20Week%2002.md)**
+- **[Practice Questions - Week 02](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2002%20-%20Neural%20Network%20Training/English/Practice%20Questions%20-%20Week%2002.md)**
 
-**Week 03 - Advice for Applying Machine Learning** — 17 videos
+### Week 03 - Advice for Applying Machine Learning — 17 lectures
 
 - [01 - Deciding what to try next](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2003%20-%20Advice%20for%20Applying%20Machine%20Learning/English/01%20-%20Deciding%20what%20to%20try%20next.md)
 - [02 - Evaluating a model](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2003%20-%20Advice%20for%20Applying%20Machine%20Learning/English/02%20-%20Evaluating%20a%20model.md)
@@ -135,10 +205,10 @@ Bilingual (English / Arabic) study notes for the **Machine Learning Specializati
 - [15 - Fairness bias and ethics](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2003%20-%20Advice%20for%20Applying%20Machine%20Learning/English/15%20-%20Fairness%20bias%20and%20ethics.md)
 - [16 - Error metrics for skewed datasets](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2003%20-%20Advice%20for%20Applying%20Machine%20Learning/English/16%20-%20Error%20metrics%20for%20skewed%20datasets.md)
 - [17 - Trading off precision and recall](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2003%20-%20Advice%20for%20Applying%20Machine%20Learning/English/17%20-%20Trading%20off%20precision%20and%20recall.md)
-- [Cheat Sheet - Week 03](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2003%20-%20Advice%20for%20Applying%20Machine%20Learning/English/Cheat%20Sheet%20-%20Week%2003.md)
-- [Practice Questions - Week 03](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2003%20-%20Advice%20for%20Applying%20Machine%20Learning/English/Practice%20Questions%20-%20Week%2003.md)
+- **[Cheat Sheet - Week 03](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2003%20-%20Advice%20for%20Applying%20Machine%20Learning/English/Cheat%20Sheet%20-%20Week%2003.md)**
+- **[Practice Questions - Week 03](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2003%20-%20Advice%20for%20Applying%20Machine%20Learning/English/Practice%20Questions%20-%20Week%2003.md)**
 
-**Week 04 - Decision Trees** — 14 videos
+### Week 04 - Decision Trees — 14 lectures
 
 - [01 - Decision tree model](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2004%20-%20Decision%20Trees/English/01%20-%20Decision%20tree%20model.md)
 - [02 - Learning Process](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2004%20-%20Decision%20Trees/English/02%20-%20Learning%20Process.md)
@@ -154,12 +224,15 @@ Bilingual (English / Arabic) study notes for the **Machine Learning Specializati
 - [12 - XGBoost](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2004%20-%20Decision%20Trees/English/12%20-%20XGBoost.md)
 - [13 - When to use decision trees](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2004%20-%20Decision%20Trees/English/13%20-%20When%20to%20use%20decision%20trees.md)
 - [14 - Andrew Ng and Chris Manning on Natural Language Processing](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2004%20-%20Decision%20Trees/English/14%20-%20Andrew%20Ng%20and%20Chris%20Manning%20on%20Natural%20Language%20Processing.md)
-- [Cheat Sheet - Week 04](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2004%20-%20Decision%20Trees/English/Cheat%20Sheet%20-%20Week%2004.md)
-- [Practice Questions - Week 04](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2004%20-%20Decision%20Trees/English/Practice%20Questions%20-%20Week%2004.md)
+- **[Cheat Sheet - Week 04](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2004%20-%20Decision%20Trees/English/Cheat%20Sheet%20-%20Week%2004.md)**
+- **[Practice Questions - Week 04](Course%202%20-%20Advanced%20Learning%20Algorithms/Week%2004%20-%20Decision%20Trees/English/Practice%20Questions%20-%20Week%2004.md)**
 
-### Course 3 - Unsupervised Learning Recommenders Reinforcement Learning
+</details>
 
-**Week 01 - Unsupervised Learning** — 13 videos
+<details>
+<summary><b>Course 3 - Unsupervised Learning Recommenders Reinforcement Learning</b> — 46 lectures</summary>
+
+### Week 01 - Unsupervised Learning — 13 lectures
 
 - [01 - Welcome](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2001%20-%20Unsupervised%20Learning/English/01%20-%20Welcome.md)
 - [02 - What is clustering](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2001%20-%20Unsupervised%20Learning/English/02%20-%20What%20is%20clustering.md)
@@ -174,10 +247,10 @@ Bilingual (English / Arabic) study notes for the **Machine Learning Specializati
 - [11 - Developing and evaluating an anomaly detection system](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2001%20-%20Unsupervised%20Learning/English/11%20-%20Developing%20and%20evaluating%20an%20anomaly%20detection%20system.md)
 - [12 - Anomaly detection vs supervised learning](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2001%20-%20Unsupervised%20Learning/English/12%20-%20Anomaly%20detection%20vs%20supervised%20learning.md)
 - [13 - Choosing what features to use](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2001%20-%20Unsupervised%20Learning/English/13%20-%20Choosing%20what%20features%20to%20use.md)
-- [Cheat Sheet - Week 01](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2001%20-%20Unsupervised%20Learning/English/Cheat%20Sheet%20-%20Week%2001.md)
-- [Practice Questions - Week 01](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2001%20-%20Unsupervised%20Learning/English/Practice%20Questions%20-%20Week%2001.md)
+- **[Cheat Sheet - Week 01](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2001%20-%20Unsupervised%20Learning/English/Cheat%20Sheet%20-%20Week%2001.md)**
+- **[Practice Questions - Week 01](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2001%20-%20Unsupervised%20Learning/English/Practice%20Questions%20-%20Week%2001.md)**
 
-**Week 02 - Recommender Systems** — 15 videos
+### Week 02 - Recommender Systems — 15 lectures
 
 - [01 - Making recommendations](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2002%20-%20Recommender%20Systems/English/01%20-%20Making%20recommendations.md)
 - [02 - Using per-item features](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2002%20-%20Recommender%20Systems/English/02%20-%20Using%20per-item%20features.md)
@@ -194,10 +267,10 @@ Bilingual (English / Arabic) study notes for the **Machine Learning Specializati
 - [13 - Reducing the number of features](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2002%20-%20Recommender%20Systems/English/13%20-%20Reducing%20the%20number%20of%20features.md)
 - [14 - PCA algorithm](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2002%20-%20Recommender%20Systems/English/14%20-%20PCA%20algorithm.md)
 - [15 - PCA in code](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2002%20-%20Recommender%20Systems/English/15%20-%20PCA%20in%20code.md)
-- [Cheat Sheet - Week 02](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2002%20-%20Recommender%20Systems/English/Cheat%20Sheet%20-%20Week%2002.md)
-- [Practice Questions - Week 02](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2002%20-%20Recommender%20Systems/English/Practice%20Questions%20-%20Week%2002.md)
+- **[Cheat Sheet - Week 02](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2002%20-%20Recommender%20Systems/English/Cheat%20Sheet%20-%20Week%2002.md)**
+- **[Practice Questions - Week 02](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2002%20-%20Recommender%20Systems/English/Practice%20Questions%20-%20Week%2002.md)**
 
-**Week 03 - Reinforcement Learning** — 18 videos
+### Week 03 - Reinforcement Learning — 18 lectures
 
 - [01 - What is Reinforcement Learning](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2003%20-%20Reinforcement%20Learning/English/01%20-%20What%20is%20Reinforcement%20Learning.md)
 - [02 - Mars rover example](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2003%20-%20Reinforcement%20Learning/English/02%20-%20Mars%20rover%20example.md)
@@ -217,15 +290,23 @@ Bilingual (English / Arabic) study notes for the **Machine Learning Specializati
 - [16 - The state of reinforcement learning](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2003%20-%20Reinforcement%20Learning/English/16%20-%20The%20state%20of%20reinforcement%20learning.md)
 - [17 - Summary and thank you](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2003%20-%20Reinforcement%20Learning/English/17%20-%20Summary%20and%20thank%20you.md)
 - [18 - Andrew Ng and Chelsea Finn on AI and Robotics](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2003%20-%20Reinforcement%20Learning/English/18%20-%20Andrew%20Ng%20and%20Chelsea%20Finn%20on%20AI%20and%20Robotics.md)
-- [Cheat Sheet - Week 03](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2003%20-%20Reinforcement%20Learning/English/Cheat%20Sheet%20-%20Week%2003.md)
-- [Practice Questions - Week 03](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2003%20-%20Reinforcement%20Learning/English/Practice%20Questions%20-%20Week%2003.md)
+- **[Cheat Sheet - Week 03](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2003%20-%20Reinforcement%20Learning/English/Cheat%20Sheet%20-%20Week%2003.md)**
+- **[Practice Questions - Week 03](Course%203%20-%20Unsupervised%20Learning%20Recommenders%20Reinforcement%20Learning/Week%2003%20-%20Reinforcement%20Learning/English/Practice%20Questions%20-%20Week%2003.md)**
+
+</details>
+
+---
 
 ## Disclaimer
 
-These are personal study summaries written in my own words while taking the specialization. They are not affiliated with or endorsed by DeepLearning.AI, Andrew Ng, or Coursera, and they do not include course transcripts or other course materials. For the original course, see the [Machine Learning Specialization on Coursera](https://www.coursera.org/specializations/machine-learning-introduction).
-
-دي ملخصات مذاكرة شخصية مكتوبة بكلامي وأنا باخد التخصص، ومش تابعة لـ DeepLearning.AI أو Andrew Ng أو Coursera، ومفيهاش ترانسكريبتات أو مواد من الكورس نفسه. الكورس الأصلي على [Coursera](https://www.coursera.org/specializations/machine-learning-introduction).
+These are personal study summaries written in my own words while taking the specialization. They are not affiliated with or endorsed by DeepLearning.AI, Stanford University, Andrew Ng, or Coursera, and they contain no course transcripts or course materials. For the original program, see the [Machine Learning Specialization on Coursera](https://www.coursera.org/specializations/machine-learning-introduction).
 
 ## License
 
-The notes, code, and charts in this repository are licensed under [CC BY 4.0](LICENSE).
+Notes, code, and charts are licensed under [CC BY 4.0](LICENSE) — share and adapt with credit.
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d02670,50:8a3ffc,100:0f62fe&height=120&section=footer" width="100%"/>
+
+</div>
